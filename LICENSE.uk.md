@@ -64,4 +64,4 @@ LicenseRef-Volnist — користувацький SPDX LicenseRef для по�
 
 **Коротко: наше підтверджене авторське — ВОЛЬНІСТЬ; чуже — його ліцензія; змішане — розділити; невідоме — не перелiцензовувати.**
 
-Повна міжрепозиторна нормативна політика: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md). Центральне джерело: [ecosystem/docs/policy/VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+Повна міжрепозиторна нормативна політика: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Центральне джерело: [ecosystem/docs/policy/VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
